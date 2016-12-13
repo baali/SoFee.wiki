@@ -13,7 +13,7 @@ textual content(of the links being shared in the feed).
 
 We would also convert this feed into personal archive+referral system
 where links are saved to prevent [link-rot][] which is reported to be
-around [5%][]. 
+around [5%][] every year! 
 
 [link-rot]: https://en.wikipedia.org/wiki/Link_rot "Link rot"
 [5%]: http://idlewords.com/talks/web_design_first_100_years.htm "5% link rot per year"
