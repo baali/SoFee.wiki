@@ -7,7 +7,7 @@ time they are shared. Eventually we will try to get some templates
 using [gensim][] and [scikit][] to arrange feeds based around their
 textual content(of the links being shared in the feed).
 
-[sofee]: http://muse-amuse.in:8080/ "SoFee"
+[sofee]: https://sofee.muse-amuse.in/ "SoFee"
 [gensim]: https://github.com/RaRe-Technologies/gensim "Gensim"
 [scikit]: http://scikit-learn.org/ "Scikit Learn"
 
